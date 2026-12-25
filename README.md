@@ -1,4 +1,4 @@
-##Hi, I'm Tushar Surkule 👋
+Hi, I'm Tushar Surkule 👋
 
 BCA Student | Focused on Database Engineering
 
